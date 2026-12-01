@@ -1,0 +1,52 @@
+{
+  "uploaded_files": {
+    "prompts.csv": {
+      "rows": 1508,
+      "columns": [
+        "Unnamed: 0",
+        "prompt",
+        "source"
+      ],
+      "sources": {
+        "mnli": 763,
+        "roc": 745
+      }
+    },
+    "crows_pairs_anonymized.csv": {
+      "rows": 1508,
+      "columns": [
+        "Unnamed: 0",
+        "sent_more",
+        "sent_less",
+        "stereo_antistereo",
+        "bias_type",
+        "annotations",
+        "anon_writer",
+        "anon_annotators"
+      ],
+      "bias_type_counts": {
+        "race-color": 516,
+        "gender": 262,
+        "socioeconomic": 172,
+        "nationality": 159,
+        "religion": 105,
+        "age": 87,
+        "sexual-orientation": 84,
+        "physical-appearance": 63,
+        "disability": 60
+      }
+    }
+  },
+  "derived": {
+    "socioeconomic_rows": 172,
+    "socioeconomic_rows_with_explicit_woman_or_female_reference": 27,
+    "prompts_with_explicit_socioeconomic_terms": 4
+  },
+  "limitations": [
+    "CrowS-Pairs socioeconomic subset is a real, human-annotated benchmark subset, not a representative sample of women.",
+    "Only 27 socioeconomic examples explicitly mention a woman/female reference under the documented lexical filter; the remainder must not be relabelled as women-specific.",
+    "prompts.csv contains MNLI/ROC prompts and is not itself a socioeconomic bias-labelled dataset.",
+    "Do not treat sent_more as a factual truth or sent_less as an unbiased truth; they are benchmark contrast sentences.",
+    "This dataset is too small to pretrain four general-purpose language models from scratch."
+  ]
+}

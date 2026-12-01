@@ -34,13 +34,6 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-## Deploy to GitHub
-
-1. Create a public GitHub repository named `ASBRS`.
-2. Upload the contents of this folder.
-3. On Streamlit Community Cloud, choose **New app**, select the repository, and set main file path to `app.py`.
-4. Deploy.
-
 ## Dataset files
 
 - `data/prompts_original.csv` — unchanged parsed copy of uploaded prompts.

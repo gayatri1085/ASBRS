@@ -49,7 +49,3 @@ streamlit run app.py
 CrowS-Pairs is a benchmark for measuring stereotypical associations. Its contrast sentences are not verified biographies and should not be used as factual descriptions of real individuals. A paired benchmark may test model preferences, but it does not by itself provide gold-standard debiased generations.
 
 For a women-specific study, the 27 explicit women/female-reference rows are a starting point, not a sufficient evaluation set. Add a new, consented, human-annotated benchmark with a published annotation guide, multiple annotators, adjudication, and a held-out test set.
-
-## Roadmap for actual model checkpoints
-
-A separate training corpus and compute budget are required for four general-purpose LLMs. Use the scripts in `scripts/` only after obtaining a licensed pretraining corpus or selecting a pretrained base model and defining a reproducible fine-tuning protocol. Report measured parameter counts, training steps, seeds, and validation results. Never describe random initialization or retrieval as a trained LLM.
